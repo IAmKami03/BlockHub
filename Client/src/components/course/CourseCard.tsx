@@ -17,7 +17,7 @@ export default function CourseCard({ course }: CourseCardProps) {
       <h3 className="course-card__title">{course.title}</h3>
       <p className="muted">Instructor: {course.instructor} • ({course.level})</p>
       <p className="muted course-card__duration">
-        <img src="/images/Clock Circle.svg" alt="" />
+        <img src="/Clock Circle.svg" alt="" />
         <span>Duration: {course.duration}</span>
       </p>
       {/* Link styled as a button: navigates without a full page reload */}

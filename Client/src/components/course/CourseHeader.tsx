@@ -26,12 +26,12 @@ export default function CourseHeader({ title, description, image }: CourseHeader
     <section>
       <div className="course-header__bar">
         <button className="link-btn link-btn--back" onClick={() => navigate(-1)}>
-          <img src="/images/Arrow Left.svg" alt="" />
+          <img src="/Arrow Left.svg" alt="" />
           <span>Back</span>
         </button>
         <button className="link-btn link-btn--share" onClick={handleShare}>
           <span>Share</span>
-          <img src="/images/share-08.svg" alt="" />
+          <img src="/share-08.svg" alt="" />
         </button>
       </div>
 

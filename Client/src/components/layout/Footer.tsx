@@ -8,17 +8,17 @@ export default function Footer() {
       <div className="container">
         <div className="footer__top">
           <a href="/" className="navbar__logo" aria-label="BlockHub home">
-            <img src="/images/logo.svg" alt="BlockHub" />
+            <img src="/logo.svg" alt="BlockHub" />
           </a>
           <div className="footer__social">
             <a href="#" aria-label="Telegram">
-              <img src="/images/Telegram.svg" alt="" />
+              <img src="/Telegram.svg" alt="" />
             </a>
             <a href="#" aria-label="Twitter">
-              <img src="/images/twitter.svg" alt="" />
+              <img src="/twitter.svg" alt="" />
             </a>
             <a href="#" aria-label="Discord">
-              <img src="/images/Discord.svg" alt="" />
+              <img src="/Discord.svg" alt="" />
             </a>
           </div>
         </div>

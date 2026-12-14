@@ -19,10 +19,10 @@ interface CourseInfoRow {
 export default function CourseInfoCard({ course, onEnrol }: CourseInfoCardProps) {
   // Each row = one line in the card. Built as data so adding a row is one line.
   const rows: CourseInfoRow[] = [
-    ...(course.certificate ? [{ icon: "/images/Verified Check.svg", label: "Certificate upon completion" }] : []),
-    { icon: "/images/Chart 2.svg", label: course.level },
-    { icon: "/images/Vector.svg", label: `${course.lessonsCount} Lessons` },
-    { icon: "/images/Clock Circle.svg", label: `${course.hours}hrs` },
+    ...(course.certificate ? [{ icon: "/Verified Check.svg", label: "Certificate upon completion" }] : []),
+    { icon: "/Chart 2.svg", label: course.level },
+    { icon: "/Vector.svg", label: `${course.lessonsCount} Lessons` },
+    { icon: "/Clock Circle.svg", label: `${course.hours}hrs` },
     { icon: null, label: `${course.rating} from ${course.ratingCount.toLocaleString()} people` },
   ];
 
